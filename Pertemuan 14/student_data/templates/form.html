@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block title %}{{ "Edit student" if mode == "edit" else "Add student" }}{% endblock %}
+
+{% block content %}
+  <h2>{{ "Edit student" if mode == "edit" else "Add student" }}</h2>
+
+  {% block flashes %}
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% for category, message in messages %}
+        <p class="flash {{ category }}">{{ message }}</p>
+      {% endfor %}
+    {% endwith %}
+  {% endblock %}
+
+  <form class="card" method="post">
+    <label for="student_no">Student No</label>
+    <input id="student_no" name="student_no" required
+           value="{{ student.student_no if student else '' }}"
+           {% if mode == "edit" %}readonly{% endif %}>
+
+    <label for="name">Name</label>
+    <input id="name" name="name" required
+           value="{{ student.name if student else '' }}">
+
+    <label for="major">Major</label>
+    <input id="major" name="major" required
+           value="{{ student.major if student else '' }}">
+
+    <label for="cohort">Cohort</label>
+    <input id="cohort" name="cohort" type="number" required
+           min="2000" max="2100"
+           value="{{ student.cohort if student else '' }}">
+
+    <div class="actions">
+      <button type="submit">Save</button>
+      <a href="{{ url_for('index') }}">Cancel</a>
+    </div>
+  </form>
+{% endblock %}

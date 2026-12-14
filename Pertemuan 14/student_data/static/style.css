@@ -1,0 +1,160 @@
+body {
+        font-family: 'Segoe UI', sans-serif;
+        max-width: 860px;
+        margin: 32px auto;
+        padding: 0 20px;
+        color: #222;
+        background: #c7c6c6;
+}
+
+header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+}
+
+header h1 {
+        font-size: 22px;
+}
+
+header h1 a {
+        color: #0F766E;
+        text-decoration: none;
+}
+
+a {
+        color: #0F766E;
+}
+
+.btn,
+button {
+        background: #0F766E;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        padding: 8px 14px;
+        cursor: pointer;
+        font-size: 14px;
+        text-decoration: none;
+}
+
+.btn:hover,
+button:hover {
+        background: #115E59;
+}
+
+button.danger {
+        background: #B91C1C;
+        padding: 4px 10px;
+}
+
+button.danger:hover {
+        background: #991B1B;
+}
+
+.flash {
+        border-radius: 4px;
+        padding: 10px 14px;
+        font-size: 14px;
+}
+
+.flash.success {
+        background: #DCFCE7;
+        border-left: 4px solid #15803D;
+}
+
+.flash.error {
+        background: #FEE2E2;
+        border-left: 4px solid #B91C1C;
+}
+
+.search {
+        display: flex;
+        gap: 8px;
+        margin: 18px 0 8px;
+}
+
+.search input {
+        flex: 1;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+}
+
+.search a {
+        align-self: center;
+        font-size: 14px;
+}
+
+.count {
+        color: #666;
+        font-size: 14px;
+}
+
+table {
+        border-collapse: collapse;
+        width: 100%;
+        background: #fff;
+}
+
+th,
+td {
+        border: 1px solid #e2e2e2;
+        padding: 8px 12px;
+        text-align: left;
+        font-size: 14px;
+}
+
+th {
+        background: #0F766E;
+        color: #fff;
+}
+
+tr:nth-child(even) td {
+        background: #fafafa;
+}
+
+td.actions {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+}
+
+td.actions form {
+        margin: 0;
+}
+
+.card {
+        background: #fff;
+        border-radius: 6px;
+        padding: 18px;
+        max-width: 420px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+}
+
+.card label {
+        font-size: 13px;
+        color: #555;
+        margin-top: 8px;
+}
+
+.card input {
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+}
+
+.card input[readonly] {
+        background: #f0f0f0;
+        color: #777;
+}
+
+.card .actions {
+        flex-direction: row;
+        gap: 12px;
+        margin-top: 14px;
+        align-items: center;
+}
